@@ -1,0 +1,9 @@
+{
+  "_id": { "$oid": "68e0a1c2d4b5f60718293d05" },
+  "hotelId": { "$oid": "68e0a1c2d4b5f60718293a01" },
+  "roomTypeCode": "STD",
+  "number": "305",
+  "floor": 3,
+  "status": "available",
+  "lastCleanedAt": { "$date": "2026-10-12T10:15:00Z" }
+}

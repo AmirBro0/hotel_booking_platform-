@@ -1,0 +1,43 @@
+{
+  "_id": { "$oid": "68e0a1c2d4b5f60718293c42" },
+  "code": "HB-2026-041873",
+  "status": "checked_out",
+  "guest": {
+    "_id": { "$oid": "68e0a1c2d4b5f60718293b17" },
+    "fullName": "Aigerim Sadykova",
+    "phone": "+77010000123"
+  },
+  "hotel": {
+    "_id": { "$oid": "68e0a1c2d4b5f60718293a01" },
+    "name": "Alatau View Hotel",
+    "city": "Almaty"
+  },
+  "roomType": { "code": "STD", "name": "Standard Double" },
+  "checkIn": { "$date": "2026-10-09T00:00:00Z" },
+  "checkOut": { "$date": "2026-10-12T00:00:00Z" },
+  "nights": 3,
+  "guestsCount": 2,
+  "totalPrice": 120000,
+  "currency": "KZT",
+  "payments": [
+    {
+      "type": "charge",
+      "method": "card",
+      "amount": 36000,
+      "status": "succeeded",
+      "paidAt": { "$date": "2026-09-20T11:04:00Z" }
+    },
+    {
+      "type": "charge",
+      "method": "card",
+      "amount": 84000,
+      "status": "succeeded",
+      "paidAt": { "$date": "2026-10-09T10:32:00Z" }
+    }
+  ],
+  "assignedRoom": {
+    "_id": { "$oid": "68e0a1c2d4b5f60718293d05" },
+    "number": "305"
+  },
+  "createdAt": { "$date": "2026-09-20T11:03:00Z" }
+}

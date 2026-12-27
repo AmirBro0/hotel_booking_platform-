@@ -1,0 +1,12 @@
+{
+  "_id": { "$oid": "68e0a1c2d4b5f60718293e33" },
+  "hotelId": { "$oid": "68e0a1c2d4b5f60718293a01" },
+  "bookingId": { "$oid": "68e0a1c2d4b5f60718293c42" },
+  "guest": {
+    "_id": { "$oid": "68e0a1c2d4b5f60718293b17" },
+    "name": "Aigerim S."
+  },
+  "rating": 5,
+  "text": "Quiet room with a mountain view, and breakfast was better than we expected.",
+  "createdAt": { "$date": "2026-10-13T09:20:00Z" }
+}

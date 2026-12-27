@@ -1,0 +1,13 @@
+{
+  "_id": { "$oid": "68e0a1c2d4b5f60718293b17" },
+  "fullName": "Aigerim Sadykova",
+  "email": "aigerim.sadykova@example.com",
+  "phone": "+77010000123",
+  "country": "KZ",
+  "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$c2FtcGxlc2FsdA$c2FtcGxlaGFzaA",
+  "favoriteHotelIds": [
+    { "$oid": "68e0a1c2d4b5f60718293a01" },
+    { "$oid": "68e0a1c2d4b5f60718293a09" }
+  ],
+  "createdAt": { "$date": "2026-08-02T14:25:00Z" }
+}

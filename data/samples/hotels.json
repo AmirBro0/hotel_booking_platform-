@@ -1,0 +1,76 @@
+{
+  "_id": { "$oid": "68e0a1c2d4b5f60718293a01" },
+  "name": "Alatau View Hotel",
+  "city": "Almaty",
+  "address": "Dostyk Avenue 214",
+  "stars": 4,
+  "description": "Family-run hotel near the mountains, 15 minutes by car from the city centre.",
+  "amenities": ["wifi", "parking", "breakfast", "gym"],
+  "photos": ["alatau-view/front.jpg", "alatau-view/lobby.jpg"],
+  "status": "active",
+  "roomTypes": [
+    {
+      "code": "STD",
+      "name": "Standard Double",
+      "maxGuests": 2,
+      "areaM2": 22,
+      "beds": "1 double",
+      "basePrice": 36000
+    },
+    {
+      "code": "DLX",
+      "name": "Deluxe Mountain View",
+      "maxGuests": 3,
+      "areaM2": 32,
+      "beds": "1 king, 1 sofa",
+      "basePrice": 54000
+    },
+    {
+      "code": "FAM",
+      "name": "Family Suite",
+      "maxGuests": 5,
+      "areaM2": 48,
+      "beds": "1 king, 2 single",
+      "basePrice": 78000
+    }
+  ],
+  "rating": { "sum": 941, "count": 205, "avg": 4.6 },
+  "recentReviews": [
+    {
+      "_id": { "$oid": "68e0a1c2d4b5f60718293e33" },
+      "guestName": "Aigerim S.",
+      "rating": 5,
+      "text": "Quiet room with a mountain view, and breakfast was better than we expected.",
+      "createdAt": { "$date": "2026-10-13T09:20:00Z" }
+    },
+    {
+      "_id": { "$oid": "68e0a1c2d4b5f60718293e32" },
+      "guestName": "Daniel K.",
+      "rating": 4,
+      "text": "Good location, but the parking was full on Saturday.",
+      "createdAt": { "$date": "2026-10-11T18:05:00Z" }
+    },
+    {
+      "_id": { "$oid": "68e0a1c2d4b5f60718293e31" },
+      "guestName": "Madina T.",
+      "rating": 5,
+      "text": "Very friendly staff and a clean room.",
+      "createdAt": { "$date": "2026-10-08T07:42:00Z" }
+    },
+    {
+      "_id": { "$oid": "68e0a1c2d4b5f60718293e30" },
+      "guestName": "Ruslan A.",
+      "rating": 3,
+      "text": "The room was fine, the wifi was slow in the evening.",
+      "createdAt": { "$date": "2026-10-05T20:11:00Z" }
+    },
+    {
+      "_id": { "$oid": "68e0a1c2d4b5f60718293e2f" },
+      "guestName": "Elena P.",
+      "rating": 5,
+      "text": "We stayed with two children and had enough space.",
+      "createdAt": { "$date": "2026-10-02T12:30:00Z" }
+    }
+  ],
+  "createdAt": { "$date": "2026-05-18T08:00:00Z" }
+}
